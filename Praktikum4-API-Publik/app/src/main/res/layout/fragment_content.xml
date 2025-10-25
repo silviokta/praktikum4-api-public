@@ -1,0 +1,46 @@
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/fragment_content"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:layout_marginTop="10dp"
+    app:cardCornerRadius="16dp"
+    app:cardBackgroundColor="#54630F"
+    app:cardPreventCornerOverlap="false"
+    app:cardUseCompatPadding="true">
+
+    <RelativeLayout
+        android:id="@+id/bottomContent"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent">
+
+        <RelativeLayout
+            android:id="@+id/cardContentEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#54630F"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/txt_power"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:fontFamily="@font/lexend_light"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+        </RelativeLayout>
+
+        <View
+            android:id="@+id/border_card"
+            android:layout_width="2dp"
+            android:layout_height="match_parent"
+            android:layout_alignTop="@id/cardContentEmpty"
+            android:layout_alignBottom="@id/cardContentEmpty"
+            android:layout_alignParentStart="true"
+            android:background="#4ACFFF"/>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>
